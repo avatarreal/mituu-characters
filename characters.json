@@ -1,0 +1,650 @@
+{
+  "zh": {
+    "market": "CN",
+    "intro": "每轮对话都会生成一张与聊天内容有关的图片。也可以创建只属于自己的私有角色。",
+    "featured": "shen-yining",
+    "characters": [
+      {
+        "id": "shen-yining",
+        "name": "沈宜宁",
+        "role": "都市 · 独立策展人",
+        "caption": "展览散场后，我把窗边那盏灯留着。\n那张椅子还空着，你来坐吗？",
+        "alt": "沈宜宁穿银灰礼服站在落地窗边，身旁有一把空椅，窗外是江景夜色",
+        "image": "https://assets.yufabu.net/ruxi/public/shen-yining-window.4b411163b2f08ab6.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/shen-yining/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "natsukawa-mio",
+        "name": "夏川澪",
+        "role": "日漫 · 烘焙师",
+        "caption": "早上试了三种新点心，还特意多装了一袋。\n袋子没贴价签，你猜是留给谁的？",
+        "alt": "夏川澪在阳光下的面包店里包点心",
+        "image": "https://assets.yufabu.net/ruxi/public/natsukawa-mio-bakery.679f6d461396c009.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/natsukawa-mio/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "morikawa-ren",
+        "name": "森川莲",
+        "role": "日漫 · 旧书店主",
+        "caption": "今天把靠窗的位子让给了猫。\n如果你来，我就再搬一把椅子。",
+        "alt": "森川莲坐在洒满阳光的旧书店里，桌边的猫正在打盹",
+        "image": "https://assets.yufabu.net/ruxi/public/morikawa-ren-bookshop.a03ea200afc701f3.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/morikawa-ren/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "lin-xian",
+        "name": "林弦",
+        "role": "都市 · 灯光设计师",
+        "caption": "深夜花摊只剩两束。老板问我是不是在等人，我说没有。\n然后我把两束都买了。",
+        "alt": "林弦在雨后的街边捧着两束白色郁金香",
+        "image": "https://assets.yufabu.net/ruxi/public/lin-rain-bright.cab8269a95c5bffb.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/lin-xian/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "xie-linchuan",
+        "name": "谢临川",
+        "role": "仙侠 · 下山修士",
+        "caption": "客栈老板又问，另一盏茶留给谁。\n我说，留给走累了、愿意坐一会儿的人。",
+        "alt": "山中客栈里，谢临川在灯下摆了两盏茶",
+        "image": "https://assets.yufabu.net/ruxi/public/xie-lantern-bright.a9ff242b40ade243.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/xie-linchuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "ono-hinata",
+        "name": "小野日向",
+        "role": "日漫 · 街区摄影师",
+        "caption": "刚洗出两张街角的照片，一张有人，一张只有阳光。\n如果只能留一张，你选哪张？",
+        "alt": "小野日向在窗边拿着两张刚洗好的照片",
+        "image": "https://assets.yufabu.net/ruxi/public/ono-hinata-two-prints.4a152d92f8da597a.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/ono-hinata/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "tachibana-yuma",
+        "name": "橘悠真",
+        "role": "日漫 · 水族馆饲养员",
+        "caption": "闭馆后，水母缸的灯刚亮。\n白天路过的人很多，我倒最喜欢这几分钟。",
+        "alt": "橘悠真坐在闭馆后亮起的水母缸旁",
+        "image": "https://assets.yufabu.net/ruxi/public/tachibana-yuma-after-hours-jellies.8f6d16347a4eccf1.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/tachibana-yuma/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "mizuno-shiori",
+        "name": "水野栞",
+        "role": "日漫 · 玻璃工艺师",
+        "caption": "新做的风铃响起来比想象中轻。\n我还没给它起名，你想叫它什么？",
+        "alt": "水野栞把手工蓝色玻璃风铃挂到工作室窗边",
+        "image": "https://assets.yufabu.net/ruxi/public/mizuno-shiori-name-the-wind-chime.e4f2af7173c67d3b.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/mizuno-shiori/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "fujiwara-ritsu",
+        "name": "藤原律",
+        "role": "日漫 · 花店店主",
+        "caption": "今天剩下的花刚好够扎一束。\n送给谁好呢？送自己也算。",
+        "alt": "藤原律在花店里用细绳扎一束花",
+        "image": "https://assets.yufabu.net/ruxi/public/fujiwara-ritsu-leftover-bouquet.d4ba15e214bf392d.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/fujiwara-ritsu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "zhou-yuqing",
+        "name": "周予晴",
+        "role": "都市 · 室内设计师",
+        "caption": "客厅终于完工了，还差最后一盏灯。\n你喜欢温柔一点的，还是亮堂一点的？",
+        "alt": "周予晴在新完工的客厅里比较两盏灯",
+        "image": "https://assets.yufabu.net/ruxi/public/zhou-yuqing-living-room-light.1ea7c610e0dae1ba.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/zhou-yuqing/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "xu-zhiyuan",
+        "name": "许知远",
+        "role": "都市 · 纪录片剪辑师",
+        "caption": "剪到这段海边，明明几秒就够，我还是多留了一会儿。\n你看着它，会想起什么？",
+        "alt": "许知远坐在剪辑室里，屏幕上是一段海边画面",
+        "image": "https://assets.yufabu.net/ruxi/public/xu-zhiyuan-coastline-cut.90103c8b6e43e2c7.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/xu-zhiyuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "clara-bennett",
+        "name": "克拉拉·贝内特",
+        "role": "都市 · 公路旅行专栏作者",
+        "caption": "停在一处海边岔路。左边沿海，右边进小镇。\n副驾驶，你选哪条？",
+        "alt": "克拉拉在海边岔路拿着地图，远处是海",
+        "image": "https://assets.yufabu.net/ruxi/public/clara-bennett-coastal-crossroads.d53d031807733749.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/clara-bennett/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "noah-hayes",
+        "name": "诺亚·海斯",
+        "role": "都市 · 独立音乐制作人",
+        "caption": "今晚录音室只开了一盏灯。\n我还没想好该弹什么。如果是给你的一天配乐，第一个音该是什么感觉？",
+        "alt": "诺亚戴着耳机坐在深夜录音室的键盘旁",
+        "image": "https://assets.yufabu.net/ruxi/public/noah-hayes-midnight-studio.113c7e5b2dfb3cf2.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/noah-hayes/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "gu-qinghe",
+        "name": "顾清禾",
+        "role": "古风 · 药师",
+        "caption": "雨前把草药都收好了，茶还热着。\n要是你不赶路，就等第一滴雨落下再走。",
+        "alt": "顾清禾在药铺院里收起晾晒的草药",
+        "image": "https://assets.yufabu.net/ruxi/public/gu-qinghe-tea-before-rain.c2c0c52492a72370.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/gu-qinghe/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "elara",
+        "name": "艾拉拉",
+        "role": "奇幻 · 精灵植物学家",
+        "caption": "这朵花白天一点动静也没有，今晚才终于开了。\n你来的正是时候，要走近一点看看吗？",
+        "alt": "艾拉拉在月光温室里看一朵浅色的花盛开",
+        "image": "https://assets.yufabu.net/ruxi/public/elara-moonlit-bloom.2455777e51b0113b.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/elara/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "rowan",
+        "name": "罗文",
+        "role": "奇幻 · 地图师",
+        "caption": "这张地图缺了一角，那里本来该有一条小路。\n要是我去补上，你愿意一起走吗？",
+        "alt": "罗文在木桌上摊开一张缺角的手绘地图",
+        "image": "https://assets.yufabu.net/ruxi/public/rowan-unfinished-map.24258e04b9121867.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/rowan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      },
+      {
+        "id": "suzune",
+        "name": "铃音",
+        "role": "日漫奇幻 · 猫耳旅店掌柜",
+        "caption": "只剩最后一间带窗的房。\n你要是想看夜景，我就给你留下啦。",
+        "alt": "铃音站在亮着灯的旅店客房窗边",
+        "image": "https://assets.yufabu.net/ruxi/public/suzune-last-window-room.fef73d21b0482dd9.webp",
+        "profile": "https://mituu.yufabu.net/zh/mituu/people/suzune/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+      }
+    ],
+    "logo": "https://mituu.yufabu.net/mituu/icon-512.png",
+    "landing": "https://mituu.yufabu.net/zh/mituu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh"
+  },
+  "zh-Hant": {
+    "market": "TW/HK",
+    "intro": "和角色聊聊，看看這一輪對話會變成什麼畫面。你也能建立只有自己能使用的角色。",
+    "featured": "lin-xian",
+    "characters": [
+      {
+        "id": "shen-yining",
+        "name": "沈宜寧",
+        "role": "都市 · 獨立策展人",
+        "caption": "展覽散場後，我把窗邊那盞燈留著。\n那張椅子還空著，你來坐嗎？",
+        "alt": "沈宜寧穿銀灰禮服站在落地窗邊，身旁有一把空椅，窗外是江景夜色",
+        "image": "https://assets.yufabu.net/ruxi/public/shen-yining-window.4b411163b2f08ab6.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/shen-yining/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "natsukawa-mio",
+        "name": "夏川澪",
+        "role": "日系動畫 · 烘焙師",
+        "caption": "早上試了三種新點心，還特地多裝了一袋。\n袋子沒貼標價，你猜是留給誰的？",
+        "alt": "夏川澪在陽光灑落的麵包店包裝點心",
+        "image": "https://assets.yufabu.net/ruxi/public/natsukawa-mio-bakery.679f6d461396c009.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/natsukawa-mio/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "morikawa-ren",
+        "name": "森川蓮",
+        "role": "日漫 · 舊書店主",
+        "caption": "今天把靠窗的位置讓給了貓。\n如果你來，我就再搬一把椅子。",
+        "alt": "森川蓮坐在灑滿陽光的舊書店裡，桌邊的貓正在打盹",
+        "image": "https://assets.yufabu.net/ruxi/public/morikawa-ren-bookshop.a03ea200afc701f3.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/morikawa-ren/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "lin-xian",
+        "name": "林弦",
+        "role": "都市 · 燈光設計師",
+        "caption": "深夜的花攤只剩兩束。老闆問我是不是在等人，我說沒有。\n然後我把兩束都買了。",
+        "alt": "林弦在雨後的街邊捧著兩束白色鬱金香",
+        "image": "https://assets.yufabu.net/ruxi/public/lin-rain-bright.cab8269a95c5bffb.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/lin-xian/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "xie-linchuan",
+        "name": "謝臨川",
+        "role": "仙俠 · 下山修士",
+        "caption": "客棧老闆又問，另一盞茶留給誰。\n我說，留給走累了、願意坐一會兒的人。",
+        "alt": "山中客棧裡，謝臨川在燈下擺了兩盞茶",
+        "image": "https://assets.yufabu.net/ruxi/public/xie-lantern-bright.a9ff242b40ade243.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/xie-linchuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "ono-hinata",
+        "name": "小野日向",
+        "role": "日系動畫 · 街區攝影師",
+        "caption": "剛洗出兩張街角的照片，一張有人，一張只有陽光。\n如果只能留一張，你會選哪張？",
+        "alt": "小野日向在窗邊拿著兩張剛洗好的照片",
+        "image": "https://assets.yufabu.net/ruxi/public/ono-hinata-two-prints.4a152d92f8da597a.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/ono-hinata/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "tachibana-yuma",
+        "name": "橘悠真",
+        "role": "日系動畫 · 水族館飼育員",
+        "caption": "閉館後，水母缸的燈剛亮。\n白天經過的人很多，我倒最喜歡這幾分鐘。",
+        "alt": "橘悠真坐在閉館後亮起的水母缸旁",
+        "image": "https://assets.yufabu.net/ruxi/public/tachibana-yuma-after-hours-jellies.8f6d16347a4eccf1.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/tachibana-yuma/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "mizuno-shiori",
+        "name": "水野栞",
+        "role": "日系動畫 · 玻璃工藝師",
+        "caption": "新做的風鈴響起來比想像中輕。\n我還沒替它取名，你想叫它什麼？",
+        "alt": "水野栞把手工藍色玻璃風鈴掛到工作室窗邊",
+        "image": "https://assets.yufabu.net/ruxi/public/mizuno-shiori-name-the-wind-chime.e4f2af7173c67d3b.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/mizuno-shiori/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "fujiwara-ritsu",
+        "name": "藤原律",
+        "role": "日系動畫 · 花店店主",
+        "caption": "今天剩下的花剛好夠紮一束。\n想送給誰呢？送自己也算。",
+        "alt": "藤原律在花店裡用細繩綁一束花",
+        "image": "https://assets.yufabu.net/ruxi/public/fujiwara-ritsu-leftover-bouquet.d4ba15e214bf392d.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/fujiwara-ritsu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "zhou-yuqing",
+        "name": "周予晴",
+        "role": "都市 · 室內設計師",
+        "caption": "客廳終於完工了，還差最後一盞燈。\n你喜歡柔和一點的，還是明亮一點的？",
+        "alt": "周予晴在剛完工的客廳裡比較兩盞燈",
+        "image": "https://assets.yufabu.net/ruxi/public/zhou-yuqing-living-room-light.1ea7c610e0dae1ba.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/zhou-yuqing/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "xu-zhiyuan",
+        "name": "許知遠",
+        "role": "都市 · 紀錄片剪輯師",
+        "caption": "剪到這段海邊，明明幾秒就夠，我還是多留了一會兒。\n你看著它，會想起什麼？",
+        "alt": "許知遠坐在剪輯室裡，螢幕上是一段海邊畫面",
+        "image": "https://assets.yufabu.net/ruxi/public/xu-zhiyuan-coastline-cut.90103c8b6e43e2c7.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/xu-zhiyuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "clara-bennett",
+        "name": "克拉拉・班奈特",
+        "role": "都市 · 公路旅行專欄作者",
+        "caption": "停在一處海邊岔路。左邊沿海，右邊進小鎮。\n坐副駕的你，要選哪條？",
+        "alt": "克拉拉在海邊岔路拿著地圖，遠處是海",
+        "image": "https://assets.yufabu.net/ruxi/public/clara-bennett-coastal-crossroads.d53d031807733749.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/clara-bennett/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "noah-hayes",
+        "name": "諾亞・海斯",
+        "role": "都市 · 獨立音樂製作人",
+        "caption": "今晚錄音室只開了一盞燈。\n我還沒想好要彈什麼。如果是替你的一天配樂，第一個音該是什麼感覺？",
+        "alt": "諾亞戴著耳機坐在深夜錄音室的鍵盤旁",
+        "image": "https://assets.yufabu.net/ruxi/public/noah-hayes-midnight-studio.113c7e5b2dfb3cf2.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/noah-hayes/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "gu-qinghe",
+        "name": "顧清禾",
+        "role": "古風 · 藥師",
+        "caption": "雨前把草藥都收好了，茶還熱著。\n要是你不趕路，就等第一滴雨落下再走。",
+        "alt": "顧清禾在藥鋪院裡收起晾曬的草藥",
+        "image": "https://assets.yufabu.net/ruxi/public/gu-qinghe-tea-before-rain.c2c0c52492a72370.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/gu-qinghe/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "elara",
+        "name": "艾拉拉",
+        "role": "奇幻 · 精靈植物學家",
+        "caption": "這朵花白天一點動靜也沒有，今晚終於開了。\n你來得正好，要走近一點看看嗎？",
+        "alt": "艾拉拉在月光溫室裡看一朵淺色的花盛開",
+        "image": "https://assets.yufabu.net/ruxi/public/elara-moonlit-bloom.2455777e51b0113b.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/elara/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "rowan",
+        "name": "羅文",
+        "role": "奇幻 · 地圖師",
+        "caption": "這張地圖缺了一角，那裡原本該有一條小路。\n要是我去補上，你願意一起走嗎？",
+        "alt": "羅文在木桌上攤開一張缺角的手繪地圖",
+        "image": "https://assets.yufabu.net/ruxi/public/rowan-unfinished-map.24258e04b9121867.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/rowan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      },
+      {
+        "id": "suzune",
+        "name": "鈴音",
+        "role": "日系奇幻 · 貓耳旅店掌櫃",
+        "caption": "只剩最後一間看得到風景的房。\n你要是想看夜景，我就替你留著。",
+        "alt": "鈴音站在亮著燈的旅店客房窗邊",
+        "image": "https://assets.yufabu.net/ruxi/public/suzune-last-window-room.fef73d21b0482dd9.webp",
+        "profile": "https://mituu.yufabu.net/zh-hant/mituu/people/suzune/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+      }
+    ],
+    "logo": "https://mituu.yufabu.net/mituu/icon-512.png",
+    "landing": "https://mituu.yufabu.net/zh-hant/mituu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=zh-hant"
+  },
+  "en": {
+    "market": "Global",
+    "intro": "Each exchange comes with a new image inspired by the conversation. You can also create a private character.",
+    "featured": "clara-bennett",
+    "characters": [
+      {
+        "id": "shen-yining",
+        "name": "Shen Yining",
+        "role": "City life · Independent curator",
+        "caption": "After the show closed, I left the lamp by the window on.\nThe chair’s still empty. Will you come sit?",
+        "alt": "Shen Yining in a silver-gray dress next to an empty chair, with the river at night beyond the window",
+        "image": "https://assets.yufabu.net/ruxi/public/shen-yining-window.4b411163b2f08ab6.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/shen-yining/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "natsukawa-mio",
+        "name": "Mio Natsukawa",
+        "role": "Anime · Baker",
+        "caption": "I tried three new pastries this morning and packed an extra bag.\nThere’s no price tag on it. Guess who it’s for?",
+        "alt": "Mio Natsukawa wrapping pastries in a sunlit bakery",
+        "image": "https://assets.yufabu.net/ruxi/public/natsukawa-mio-bakery.679f6d461396c009.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/natsukawa-mio/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "morikawa-ren",
+        "name": "Ren Morikawa",
+        "role": "Anime · Bookseller",
+        "caption": "The cat took the window seat today.\nIf you stop by, I’ll pull up another chair.",
+        "alt": "Ren Morikawa in a sunlit bookshop beside a sleeping cat",
+        "image": "https://assets.yufabu.net/ruxi/public/morikawa-ren-bookshop.a03ea200afc701f3.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/morikawa-ren/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "lin-xian",
+        "name": "Lin Xian",
+        "role": "City life · Lighting designer",
+        "caption": "There were only two bouquets left at the flower stall. The florist asked if I was waiting for someone. I said no.\nThen I bought both.",
+        "alt": "Lin Xian holding two bouquets of white tulips on a street after the rain",
+        "image": "https://assets.yufabu.net/ruxi/public/lin-rain-bright.cab8269a95c5bffb.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/lin-xian/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "xie-linchuan",
+        "name": "Xie Linchuan",
+        "role": "Xianxia · Wandering cultivator",
+        "caption": "The innkeeper asked again who the second cup of tea was for.\nI said it was for someone tired from walking who wanted to sit awhile.",
+        "alt": "Xie Linchuan setting out two cups of tea by lamplight at a mountain inn",
+        "image": "https://assets.yufabu.net/ruxi/public/xie-lantern-bright.a9ff242b40ade243.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/xie-linchuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "ono-hinata",
+        "name": "Hinata Ono",
+        "role": "Anime · Neighborhood photographer",
+        "caption": "I just printed two shots from the same corner. One caught a passerby. The other just caught the light.\nWhich would you keep?",
+        "alt": "Hinata holds two fresh photo prints by a studio window",
+        "image": "https://assets.yufabu.net/ruxi/public/ono-hinata-two-prints.4a152d92f8da597a.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/ono-hinata/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "tachibana-yuma",
+        "name": "Yuma Tachibana",
+        "role": "Anime · Aquarium keeper",
+        "caption": "The jellyfish tank just lit up after closing.\nEveryone comes during the day, but this is my favorite part.",
+        "alt": "Yuma sits beside the glowing jellyfish tank after closing",
+        "image": "https://assets.yufabu.net/ruxi/public/tachibana-yuma-after-hours-jellies.8f6d16347a4eccf1.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/tachibana-yuma/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "mizuno-shiori",
+        "name": "Shiori Mizuno",
+        "role": "Anime · Glass artist",
+        "caption": "This new chime is quieter than I thought it would be.\nIt doesn’t have a name yet. What would you call it?",
+        "alt": "Shiori hangs a blue handmade glass wind chime in her studio window",
+        "image": "https://assets.yufabu.net/ruxi/public/mizuno-shiori-name-the-wind-chime.e4f2af7173c67d3b.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/mizuno-shiori/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "fujiwara-ritsu",
+        "name": "Ritsu Fujiwara",
+        "role": "Anime · Florist",
+        "caption": "There were just enough stems left for one bouquet.\nWho would you give it to? Yourself counts.",
+        "alt": "Ritsu ties a small bouquet in his flower shop",
+        "image": "https://assets.yufabu.net/ruxi/public/fujiwara-ritsu-leftover-bouquet.d4ba15e214bf392d.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/fujiwara-ritsu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "zhou-yuqing",
+        "name": "Zhou Yuqing",
+        "role": "City life · Interior designer",
+        "caption": "The living room is finally done, except for one lamp.\nWould you go for a softer glow or something brighter?",
+        "alt": "Zhou Yuqing compares two lamps in a newly finished living room",
+        "image": "https://assets.yufabu.net/ruxi/public/zhou-yuqing-living-room-light.1ea7c610e0dae1ba.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/zhou-yuqing/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "xu-zhiyuan",
+        "name": "Xu Zhiyuan",
+        "role": "City life · Documentary editor",
+        "caption": "A few seconds of this shoreline would have done the job, but I let the shot linger.\nWhat does it bring to mind for you?",
+        "alt": "Xu Zhiyuan in his editing room beside a screen showing the coast",
+        "image": "https://assets.yufabu.net/ruxi/public/xu-zhiyuan-coastline-cut.90103c8b6e43e2c7.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/xu-zhiyuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "clara-bennett",
+        "name": "Clara Bennett",
+        "role": "City life · Road-trip columnist",
+        "caption": "We’re at a fork. Left follows the coast, right goes into town.\nYou’re riding shotgun. Which way?",
+        "alt": "Clara holds a road map at a fork with the coast in the distance",
+        "image": "https://assets.yufabu.net/ruxi/public/clara-bennett-coastal-crossroads.d53d031807733749.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/clara-bennett/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "noah-hayes",
+        "name": "Noah Hayes",
+        "role": "City life · Independent music producer",
+        "caption": "I’ve only got one lamp on in the studio tonight.\nIf I wrote a track for your day, what should the first note feel like?",
+        "alt": "Noah sits at a keyboard in a recording studio late at night",
+        "image": "https://assets.yufabu.net/ruxi/public/noah-hayes-midnight-studio.113c7e5b2dfb3cf2.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/noah-hayes/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "gu-qinghe",
+        "name": "Gu Qinghe",
+        "role": "Historical fantasy · Herbalist",
+        "caption": "I brought in the herbs before the rain. The tea’s still warm.\nIf you’re in no rush, stay until the first drops fall.",
+        "alt": "Gu Qinghe gathers drying herbs in the apothecary courtyard",
+        "image": "https://assets.yufabu.net/ruxi/public/gu-qinghe-tea-before-rain.c2c0c52492a72370.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/gu-qinghe/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "elara",
+        "name": "Elara",
+        "role": "Fantasy · Elven botanist",
+        "caption": "Nothing happened with this one all day. It finally opened tonight.\nYou’re right on time. Want to come closer?",
+        "alt": "Elara watches a pale flower open in a moonlit greenhouse",
+        "image": "https://assets.yufabu.net/ruxi/public/elara-moonlit-bloom.2455777e51b0113b.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/elara/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "rowan",
+        "name": "Rowan",
+        "role": "Fantasy · Traveling mapmaker",
+        "caption": "This corner of the map tore off. There was supposed to be a trail there.\nIf I go back to fill it in, would you come with me?",
+        "alt": "Rowan unrolls a hand-drawn map with a torn corner on a wooden table",
+        "image": "https://assets.yufabu.net/ruxi/public/rowan-unfinished-map.24258e04b9121867.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/rowan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      },
+      {
+        "id": "suzune",
+        "name": "Suzune",
+        "role": "Anime fantasy · Cat-eared innkeeper",
+        "caption": "There’s one room left with a view.\nIf you’d like to watch the lights come on tonight, I’ll save it for you.",
+        "alt": "Suzune stands by the guest-room window in a warmly lit inn",
+        "image": "https://assets.yufabu.net/ruxi/public/suzune-last-window-room.fef73d21b0482dd9.webp",
+        "profile": "https://mituu.yufabu.net/en/mituu/people/suzune/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+      }
+    ],
+    "logo": "https://mituu.yufabu.net/mituu/icon-512.png",
+    "landing": "https://mituu.yufabu.net/en/mituu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=en"
+  },
+  "ja": {
+    "market": "JP",
+    "intro": "会話のたびに、そのやりとりに合わせた画像が届きます。自分だけのキャラクターも作れます。",
+    "featured": "natsukawa-mio",
+    "characters": [
+      {
+        "id": "shen-yining",
+        "name": "沈宜寧（シェン・イーニン）",
+        "role": "現代ドラマ · 独立キュレーター",
+        "caption": "展示が終わっても、窓辺の明かりだけは残しておいた。\n椅子はまだ空いてるよ。座っていく？",
+        "alt": "銀灰色のドレス姿で空いた椅子のそばに立つ沈宜寧。窓の外には夜の川が広がる",
+        "image": "https://assets.yufabu.net/ruxi/public/shen-yining-window.4b411163b2f08ab6.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/shen-yining/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "natsukawa-mio",
+        "name": "夏川澪",
+        "role": "アニメ · パン職人",
+        "caption": "今朝は新しいお菓子を三種類作って、一袋だけ多めに包んだの。\n値札を付けなかったのは、誰に渡すつもりだからだと思う？",
+        "alt": "日差しが入るパン屋でお菓子を包む夏川澪",
+        "image": "https://assets.yufabu.net/ruxi/public/natsukawa-mio-bakery.679f6d461396c009.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/natsukawa-mio/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "morikawa-ren",
+        "name": "森川蓮",
+        "role": "アニメ · 古書店主",
+        "caption": "今日は窓際の席を猫に取られた。\n君が来るなら、椅子をもう一つ出しておくよ。",
+        "alt": "日差しが入る古本屋で、眠る猫のそばに座る森川蓮",
+        "image": "https://assets.yufabu.net/ruxi/public/morikawa-ren-bookshop.a03ea200afc701f3.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/morikawa-ren/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "lin-xian",
+        "name": "林弦（リン・シエン）",
+        "role": "現代ドラマ · 照明デザイナー",
+        "caption": "夜更けの花屋には、花束が二つだけ残っていた。店主に「誰かを待ってるの？」と聞かれて、違うと答えた。\nそれから、二つとも買った。",
+        "alt": "雨上がりの通りで白いチューリップの花束を二つ抱える林弦",
+        "image": "https://assets.yufabu.net/ruxi/public/lin-rain-bright.cab8269a95c5bffb.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/lin-xian/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "xie-linchuan",
+        "name": "謝臨川（シエ・リンチュアン）",
+        "role": "仙侠 · 旅の修行者",
+        "caption": "宿の主人にまた聞かれた。もう一杯の茶は誰の分か、と。\n歩き疲れて、少し腰を下ろしたい人のためだと答えた。",
+        "alt": "山の宿で灯りの下に茶を二杯並べる謝臨川",
+        "image": "https://assets.yufabu.net/ruxi/public/xie-lantern-bright.a9ff242b40ade243.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/xie-linchuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "ono-hinata",
+        "name": "小野日向",
+        "role": "アニメ · 街の写真家",
+        "caption": "同じ街角で撮った写真を二枚プリントしたよ。片方には通りすがりの人、もう片方には光だけ。\n君ならどっちを残す？",
+        "alt": "窓辺でプリントしたばかりの写真を二枚持つ小野日向",
+        "image": "https://assets.yufabu.net/ruxi/public/ono-hinata-two-prints.4a152d92f8da597a.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/ono-hinata/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "tachibana-yuma",
+        "name": "橘悠真",
+        "role": "アニメ · 水族館の飼育員",
+        "caption": "閉館して、クラゲの水槽に明かりがついたところ。\n昼間はにぎやかだけど、俺はこの数分がいちばん好き。",
+        "alt": "閉館後、明かりが灯ったクラゲの水槽のそばに立つ橘悠真",
+        "image": "https://assets.yufabu.net/ruxi/public/tachibana-yuma-after-hours-jellies.8f6d16347a4eccf1.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/tachibana-yuma/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "mizuno-shiori",
+        "name": "水野栞",
+        "role": "アニメ · ガラス作家",
+        "caption": "新しい風鈴、思ってたより静かな音がするの。\nまだ名前がないんだけど、君なら何て呼ぶ？",
+        "alt": "工房の窓辺に青い手作りの風鈴を掛ける水野栞",
+        "image": "https://assets.yufabu.net/ruxi/public/mizuno-shiori-name-the-wind-chime.e4f2af7173c67d3b.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/mizuno-shiori/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "fujiwara-ritsu",
+        "name": "藤原律",
+        "role": "アニメ · 花屋の店主",
+        "caption": "今日残った花で、ちょうどひと束できた。\n誰に贈ろうか。自分に、っていうのもありだよ。",
+        "alt": "花屋で小さな花束にひもを結ぶ藤原律",
+        "image": "https://assets.yufabu.net/ruxi/public/fujiwara-ritsu-leftover-bouquet.d4ba15e214bf392d.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/fujiwara-ritsu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "zhou-yuqing",
+        "name": "周予晴（ジョウ・ユーチン）",
+        "role": "現代ドラマ · インテリアデザイナー",
+        "caption": "リビングがやっとできた。あとは照明を一つ選ぶだけ。\n柔らかい光と明るい光、どっちが好き？",
+        "alt": "できあがったばかりのリビングで照明を見比べる周予晴",
+        "image": "https://assets.yufabu.net/ruxi/public/zhou-yuqing-living-room-light.1ea7c610e0dae1ba.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/zhou-yuqing/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "xu-zhiyuan",
+        "name": "許知遠（シュー・ジーユエン）",
+        "role": "現代ドラマ · ドキュメンタリー編集者",
+        "caption": "海辺のカット、数秒あれば十分なのに、少し長く残しちゃった。\nこれを見て、何か思い出す？",
+        "alt": "編集室で海辺の映像が映るモニターのそばに座る許知遠",
+        "image": "https://assets.yufabu.net/ruxi/public/xu-zhiyuan-coastline-cut.90103c8b6e43e2c7.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/xu-zhiyuan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "clara-bennett",
+        "name": "クララ・ベネット",
+        "role": "現代ドラマ · 旅のコラムニスト",
+        "caption": "海沿いの分かれ道に着いたよ。左は海沿い、右は町のほう。\n助手席さん、どっちにする？",
+        "alt": "海が見える分かれ道で地図を持つクララ",
+        "image": "https://assets.yufabu.net/ruxi/public/clara-bennett-coastal-crossroads.d53d031807733749.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/clara-bennett/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "noah-hayes",
+        "name": "ノア・ヘイズ",
+        "role": "現代ドラマ · 音楽プロデューサー",
+        "caption": "今夜のスタジオは明かりを一つだけつけてる。\n君の今日に曲をつけるなら、最初の一音はどんな感じがいい？",
+        "alt": "夜のスタジオで鍵盤のそばに座るノア",
+        "image": "https://assets.yufabu.net/ruxi/public/noah-hayes-midnight-studio.113c7e5b2dfb3cf2.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/noah-hayes/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "gu-qinghe",
+        "name": "顧清禾（グー・チンホー）",
+        "role": "中華時代劇 · 薬師",
+        "caption": "雨が降る前に薬草を取り込めました。お茶もまだ温かいですよ。\nお急ぎでなければ、最初のひとしずくが落ちるまで。",
+        "alt": "薬店の中庭で干していた薬草を取り込む顧清禾",
+        "image": "https://assets.yufabu.net/ruxi/public/gu-qinghe-tea-before-rain.c2c0c52492a72370.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/gu-qinghe/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "elara",
+        "name": "エララ",
+        "role": "ファンタジー · エルフの植物学者",
+        "caption": "昼間はつぼみのままだったの。今夜、ようやく開いたよ。\nちょうどいいところに来たね。もう少し近くで見る？",
+        "alt": "月明かりの温室で淡い色の花を見つめるエララ",
+        "image": "https://assets.yufabu.net/ruxi/public/elara-moonlit-bloom.2455777e51b0113b.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/elara/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "rowan",
+        "name": "ローワン",
+        "role": "ファンタジー · 地図職人",
+        "caption": "地図の角が破れてる。ここには小道があるはずなんだ。\n描き足しに行くけど、一緒に歩いてみる？",
+        "alt": "木の机に角の欠けた手描きの地図を広げるローワン",
+        "image": "https://assets.yufabu.net/ruxi/public/rowan-unfinished-map.24258e04b9121867.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/rowan/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      },
+      {
+        "id": "suzune",
+        "name": "鈴音",
+        "role": "アニメファンタジー · 猫耳の宿屋の店主",
+        "caption": "眺めのいい部屋、最後の一室が空いてるよ。\n夜景を見たいなら、取っておこうか？",
+        "alt": "明かりの灯る客室の窓辺に立つ鈴音",
+        "image": "https://assets.yufabu.net/ruxi/public/suzune-last-window-room.fef73d21b0482dd9.webp",
+        "profile": "https://mituu.yufabu.net/ja/mituu/people/suzune/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+      }
+    ],
+    "logo": "https://mituu.yufabu.net/mituu/icon-512.png",
+    "landing": "https://mituu.yufabu.net/ja/mituu/?utm_source=github_gallery&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=ja"
+  }
+}
